@@ -1,8 +1,8 @@
 name: Toy native SCM validation
 on: [pull_request]
 jobs:
-  toy-check:
+  toy-check-h2:
     runs-on: ubuntu-latest
     steps:
-      - name: Run disposable smoke job
-        run: printf '%s\n' 'Disposable native SCM fixture'
+      - name: Run renamed disposable smoke job
+        run: printf '%s\n' 'Changed disposable CI check'
